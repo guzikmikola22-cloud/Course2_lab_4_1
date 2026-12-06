@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "x64\\Debug\\Hyperbola.obj",
+            "outputs": [
+                "x64\\Debug\\Hyperbola.h.obj.dt.module.json",
+                "x64\\Debug\\Hyperbola.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
